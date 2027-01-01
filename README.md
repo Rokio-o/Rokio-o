@@ -18,7 +18,6 @@
 
 # 📊 GitHub Stats:
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Rokio-o&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="165" />
   <img src="https://streak-stats.demolab.com/?user=Rokio-o&theme=dark&hide_border=false" height="165" />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Rokio-o&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165" />
 </div>
