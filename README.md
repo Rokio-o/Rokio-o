@@ -4,7 +4,7 @@
 🎓 I'm a **4th Year Computer Science student** at the **Technological Institute of the Philippines (TIP)**  
 
 - 📘 Currently learning **Web and App Development | Software Engineering | Project Management | Cloud Engineering **  
-- 💻 Exploring **Python, Flutter, and Cloudflare**  
+- 💻 Exploring **Python, React, Flutter, and Cloudflare**  
 - 🔐 Building a **Website Portfolio & Side Quests Projects for Learning**  
 - 🎥 Into **Videography, Photography, and Editing**  
 - 🤝 Open for **commissions** — just reach out!  
